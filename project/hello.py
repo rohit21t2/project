@@ -1,6 +1,7 @@
 # this is my new file
 Print('hello')
 b=20
+a=10
 
 
 # git add hello.py
